@@ -18,12 +18,12 @@ Archivo único `.html` autocontenido. Sin dependencias externas.
 Abre directamente en el navegador o despliega en GitHub Pages.
 
 **URL del recurso:**  
-🔗 [https://cmramosg01.github.io/atomo-eso/](https://cmramosg01.github.io/atomo-eso/)
+🔗  [https://cmramosg01.github.io/atomo_2eso/](https://cmramosg01.github.io/atomo_2eso/)
 
 ## Autoría
 
 **Cristina Ramos García**  
-Profesora de Física y Química · IES San José, Badajoz  
+Profesora de Matemáticas y Física y Química · IES San José, Badajoz  
 🌐 [www.cienciasymates.com](https://www.cienciasymates.com)
 
 ---
